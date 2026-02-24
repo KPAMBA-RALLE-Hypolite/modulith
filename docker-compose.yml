@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: todo_db_container
+    environment:
+      POSTGRES_USER: administrateur
+      POSTGRES_PASSWORD: Hypo18IUGE
+      POSTGRES_DB: todo_db
+    ports:
+      - "5431:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
